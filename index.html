@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinos Destacados</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="JS/app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Destinos Destacados</h1>
+        <p>Administra tus destinos turísticos</p>
+    </header>
+
+    <main>
+
+        <section class="formulario">
+            <h2>Registrar destino</h2>
+
+            <form id="formDestino">
+
+                <input type="hidden" id="idDestino">
+
+                <label>Nombre del destino</label>
+                <input type="text" id="nombre" placeholder="Ej: Salar de Uyuni" required>
+
+                <label>Ubicación</label>
+                <input type="text" id="ubicacion" placeholder="Ej: Potosí, Bolivia" required>
+
+                <label>Descripción</label>
+                <textarea id="descripcion" placeholder="Describe el destino" required></textarea>
+
+                <label>Imagen (URL)</label>
+                <input type="url" id="imagen" placeholder="https://ejemplo.com/imagen.jpg">
+
+                <button type="submit" id="btnGuardar">Guardar destino</button>
+
+                <button type="button" id="btnCancelar" class="cancelar">
+                    Cancelar edición
+                </button>
+
+            </form>
+        </section>
+
+        <section class="lista">
+            <h2>Lista de destinos</h2>
+
+            <div id="contenedorDestinos" class="destinos">
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto de Desarrollo Web</p>
+    </footer>
+
+</body>
+</html>
